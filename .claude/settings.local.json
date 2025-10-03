@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter clean:*)",
+      "Bash(flutter pub:*)",
+      "Bash(flutter analyze:*)",
+      "Bash(flutter run:*)",
+      "Bash(dir:*)",
+      "Bash(netcat:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
